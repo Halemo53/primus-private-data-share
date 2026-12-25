@@ -1,0 +1,6 @@
+{
+  "name": "Primus Private Data Share",
+  "description": "Privacy-preserving peer-to-peer data sharing marketplace using AES-256-GCM/RSA-OAEP encryption simulation and Primus zkTLS payment verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

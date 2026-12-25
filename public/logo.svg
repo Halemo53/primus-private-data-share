@@ -1,0 +1,19 @@
+<svg width="248" height="48" viewBox="0 0 248 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Primus Private Data Share">
+  <defs>
+    <linearGradient id="primus-logo-diamond" x1="12" y1="10" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="50%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+  </defs>
+  <circle cx="24" cy="24" r="20" fill="none" stroke="#BAE6FD" stroke-width="1.5" stroke-dasharray="3.5 3.5" />
+  <path d="M11.5 24H4.5M7.2 21.1L4.2 24L7.2 26.9" stroke="#38BDF8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M36.5 24H43.5M40.8 21.1L43.8 24L40.8 26.9" stroke="#0284C7" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="24,10 36,24 24,38 12,24" fill="#FFFFFF" stroke="url(#primus-logo-diamond)" stroke-width="2.2" stroke-linejoin="round" />
+  <circle cx="24" cy="22" r="3" fill="#0284C7" />
+  <path d="M22.7 24.4L22 29.2a1 1 0 0 0 1 1.1h2a1 1 0 0 0 1-1.1l-0.7-4.8z" fill="#0EA5E9" />
+  <text x="58" y="29" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.02em">
+    <tspan fill="#0F172A">Primus </tspan>
+    <tspan fill="#0284C7">Data Share</tspan>
+  </text>
+</svg>
